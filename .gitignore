@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Terraform / OpenTofu artifacts (only for optional future labs)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+
+# Local credentials and environment
+.env
+.env.*
+!.env.example
+.aws/
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+
