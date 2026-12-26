@@ -1,0 +1,106 @@
+category,service_or_feature,scenario_id,study_mode,status,source
+Analytics,Amazon AppFlow,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Analytics,Amazon Athena,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Analytics,Amazon EMR,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Analytics,Amazon Kinesis Data Streams,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Analytics,Amazon Managed Streaming for Apache Kafka (Amazon MSK),domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Analytics,Amazon OpenSearch Service,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Analytics,Amazon QuickSight,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Analytics,Amazon Redshift,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Analytics,AWS Clean Rooms,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Analytics,AWS Glue,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Analytics,AWS Lake Formation,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Application Integration,Amazon EventBridge,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Application Integration,Amazon MQ,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Application Integration,Amazon SNS,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Application Integration,Amazon SQS,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Application Integration,AWS Step Functions,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Cloud Financial Management,AWS Budgets,domain-3,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Cloud Financial Management,AWS Cost and Usage Report,domain-3,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Cloud Financial Management,AWS Cost Categories,domain-3,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Cloud Financial Management,AWS Cost Explorer,domain-3,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Cloud Financial Management,Reserved Instances,domain-3,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Cloud Financial Management,Savings Plans,domain-3,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Compute,Amazon EC2,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Compute,AWS Application Auto Scaling,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Compute,AWS Elastic Beanstalk,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Compute,AWS Fargate,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Compute,AWS Lambda,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Compute,AWS Local Zones,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Compute,AWS Outposts,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Containers,Amazon ECR,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Containers,Amazon ECS,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Containers,Amazon EKS,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Database,Amazon Aurora,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Database,Amazon DocumentDB,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Database,Amazon DynamoDB,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Database,Amazon ElastiCache,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Database,Amazon Keyspaces,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Database,Amazon MemoryDB,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Database,Amazon Neptune,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Database,Amazon RDS,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Database,Amazon Timestream,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Developer Tools,AWS CDK,domain-5,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Developer Tools,AWS CloudFormation,domain-5,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Developer Tools,AWS CodeBuild,domain-5,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Developer Tools,AWS CodeCommit,domain-5,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Developer Tools,AWS CodeDeploy,domain-5,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Developer Tools,AWS CodePipeline,domain-5,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Developer Tools,AWS Distro for OpenTelemetry,domain-5,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Developer Tools,AWS X-Ray,domain-5,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Machine Learning and Artificial Intelligence,Amazon Bedrock,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Machine Learning and Artificial Intelligence,Amazon SageMaker AI,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Management and Governance,Amazon CloudWatch,domain-2,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Management and Governance,AWS CloudTrail,domain-2,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Management and Governance,AWS Compute Optimizer,domain-2,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Management and Governance,AWS Config,domain-2,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Management and Governance,AWS Control Tower,domain-2,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Management and Governance,AWS Organizations,domain-2,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Management and Governance,AWS Resilience Hub,domain-2,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Management and Governance,AWS Resource Access Manager (AWS RAM),domain-2,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Management and Governance,Service Quotas,domain-2,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Management and Governance,AWS Systems Manager,domain-2,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Migration and Transfer,AWS Transform MGN (previously known as AWS Application Migration Service),domain-4,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Migration and Transfer,AWS Data Transfer Terminal,domain-4,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Migration and Transfer,AWS DMS,domain-4,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Migration and Transfer,AWS DataSync,domain-4,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Migration and Transfer,AWS SCT,domain-4,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Migration and Transfer,AWS Storage Gateway,domain-4,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Migration and Transfer,AWS Transfer Family,domain-4,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Migration and Transfer,AWS Transform,domain-4,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Networking and Content Delivery,Amazon API Gateway,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Networking and Content Delivery,Amazon CloudFront,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Networking and Content Delivery,Amazon Route 53,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Networking and Content Delivery,Amazon VPC,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Networking and Content Delivery,Amazon VPC Lattice,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Networking and Content Delivery,AWS Cloud WAN,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Networking and Content Delivery,AWS Direct Connect,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Networking and Content Delivery,AWS Global Accelerator,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Networking and Content Delivery,AWS Network Firewall,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Networking and Content Delivery,AWS PrivateLink,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Networking and Content Delivery,AWS Transit Gateway,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Networking and Content Delivery,AWS VPN,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Networking and Content Delivery,Elastic Load Balancing (ELB),domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+"Security, Identity, and Compliance",Amazon Cognito,domain-2,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+"Security, Identity, and Compliance",Amazon GuardDuty,domain-2,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+"Security, Identity, and Compliance",Amazon Inspector,domain-2,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+"Security, Identity, and Compliance",Amazon Security Lake,domain-2,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+"Security, Identity, and Compliance",Amazon Verified Permissions,domain-2,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+"Security, Identity, and Compliance",AWS Certificate Manager (ACM),domain-2,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+"Security, Identity, and Compliance",AWS CloudHSM,domain-2,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+"Security, Identity, and Compliance",AWS Directory Service,domain-2,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+"Security, Identity, and Compliance",IAM,domain-2,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+"Security, Identity, and Compliance",AWS KMS,domain-2,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+"Security, Identity, and Compliance",AWS Secrets Manager,domain-2,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+"Security, Identity, and Compliance",AWS Security Hub,domain-2,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+"Security, Identity, and Compliance",AWS Shield,domain-2,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+"Security, Identity, and Compliance",AWS Verified Access,domain-2,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+"Security, Identity, and Compliance",AWS WAF,domain-2,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Storage,Amazon Data Lifecycle Manager,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Storage,Amazon EBS,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Storage,Amazon EFS,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Storage,Amazon FSx,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Storage,Amazon S3,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Storage,AWS Backup,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Storage,AWS Elastic Disaster Recovery,domain-1,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md
+Testing and Resilience,AWS Fault Injection Service,domain-4,architecture-case,not_started,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/sap-03-in-scope-services.md

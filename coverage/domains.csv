@@ -1,0 +1,6 @@
+domain_id,name,weight_percent,scenario_id,source
+D1,Architecture Design and Implementation Built for the Cloud,25,domain-1,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/solutions-architect-professional-03.md
+D2,"Security, Compliance, and Governance",25,domain-2,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/solutions-architect-professional-03.md
+D3,Cost-Optimized Architecture Design,15,domain-3,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/solutions-architect-professional-03.md
+D4,"Resilience, Migration, and Business Continuity",15,domain-4,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/solutions-architect-professional-03.md
+D5,Operational Excellence and Automation,20,domain-5,https://docs.aws.amazon.com/aws-certification/latest/solutions-architect-professional-03/solutions-architect-professional-03.md
