@@ -4,15 +4,17 @@ PR: #1
 
 ## Verification
 
-CI is the verification path for this change. No local test or AWS deployment was run. Record the GitHub Actions run URL and exact job outcomes here after CI completes.
+GitHub Actions run [#51884930623](https://github.com/Bepoadewale/aws-sap-c03-architecture-lab/actions/runs/51884930623) passed. No local test or AWS deployment was run.
 
 ## Commands and outcomes
 
-- Pending first CI run for PR #1. Expected checks: `python scripts/check_coverage.py` and `python scripts/check_pr_record.py` on GitHub Actions.
+- `python scripts/check_coverage.py` — passed; 5 domains, 105 services/features, 21 tasks, and 115 skills validated.
+- `python scripts/check_pr_record.py` — passed; PR #1 has its ticket, evidence record, and required body sections.
 
 ## Relevant logs
 
-- Pending CI run URL and concise result.
+- [Validate exam coverage snapshot job](https://github.com/Bepoadewale/aws-sap-c03-architecture-lab/actions/runs/51884930623/job/160412773646) — passed.
+- [Require ticket and verification record job](https://github.com/Bepoadewale/aws-sap-c03-architecture-lab/actions/runs/51884930623/job/160412773353) — passed.
 
 ## Unverified behavior
 
